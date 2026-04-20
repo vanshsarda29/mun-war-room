@@ -4,10 +4,6 @@
 import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { db } from "./firebase";
 
-/**
- * Fetch all crisis documents from the "crises" collection.
- * Returns an array of crisis objects sorted by createdAt (newest first).
- */
 export const getAllCrises = async () => {
   const crisesRef = collection(db, "crises");
   const q = query(crisesRef, orderBy("createdAt", "desc"));

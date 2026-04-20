@@ -4,10 +4,6 @@
 import { useContext } from "react";
 import { AuthContext } from "../context/AuthContext";
 
-/**
- * Custom hook that returns the auth context value.
- * Usage: const { user, login, signup, logout, loading } = useAuth();
- */
 export const useAuth = () => {
   const context = useContext(AuthContext);
 

@@ -15,8 +15,6 @@ import {
 import { db } from "./firebase";
 
 /**
- * Add a new directive document to the "directives" collection.
- * Automatically appends a server-side createdAt timestamp.
  * @param {Object} directive - { userId, title, description, category }
  */
 export const addDirective = async (directive) => {
@@ -29,7 +27,6 @@ export const addDirective = async (directive) => {
 };
 
 /**
- * Fetch all directives belonging to a specific user.
  * @param {string} userId - The UID of the logged-in user
  * @returns {Array} Array of directive objects
  */
@@ -51,7 +48,6 @@ export const getUserDirectives = async (userId) => {
 };
 
 /**
- * Delete a directive document by its ID.
  * @param {string} id - Firestore document ID
  */
 export const deleteDirective = async (id) => {
